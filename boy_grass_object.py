@@ -2,9 +2,6 @@ from pico2d import *
 import random
 
 
-# Game object class here
-
-
 def handle_events():
     global running
     events = get_events()
