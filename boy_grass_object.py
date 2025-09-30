@@ -20,6 +20,8 @@ class Grass:
         self.image = load_image('grass.png')
     def draw(self):
         self.image.draw(400, 30)
+    def update(self):
+        pass
 
 
 class Boy:
@@ -34,6 +36,10 @@ class Boy:
         self.frame = (self.frame + 1) % 8
 
 
+class Ball:
+    pass
+
+
 def reset_world():
     global running
     running = True
@@ -43,6 +49,8 @@ def reset_world():
     world.append(grass)
     team = [Boy() for _ in range(11)]
     world += team
+    balls = [Ball() for _ in range(20)]
+    world += 20
 
 def update_world():
     for game_object in world:
