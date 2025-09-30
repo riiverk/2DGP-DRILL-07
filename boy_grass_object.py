@@ -21,6 +21,11 @@ class Grass:
     def draw(self):
         self.image.draw(400, 30)
 
+
+class Boy:
+    pass
+
+
 def reset_world():
     global running
     running = True
@@ -28,6 +33,8 @@ def reset_world():
     world = []
     grass = Grass()
     world.append(grass)
+    team = [Boy() for _ in range(11)]
+    world += team
 
 def update_world():
     pass
