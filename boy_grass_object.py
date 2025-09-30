@@ -28,7 +28,7 @@ class Boy:
         self.image = load_image('run_animation.png')
         self.frame = random.randint(0, 7)
     def draw(self):
-        pass
+        self.image.clip_draw(self.frame * 100, 0, 100, 100, self.x, 90)
 
 
 def reset_world():
