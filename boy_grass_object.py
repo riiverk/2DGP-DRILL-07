@@ -49,7 +49,7 @@ class Ball:
     def draw(self):
         self.image.draw(self.x, self.y)
     def update(self):
-        pass
+        self.y -= self.speed
 
 
 def reset_world():
