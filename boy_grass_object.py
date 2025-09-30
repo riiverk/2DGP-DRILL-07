@@ -51,6 +51,8 @@ class Ball:
     def update(self):
         if self.y - self.speed > 60:
             self.y -= self.speed
+        else:
+            self.y = 60
 
 
 def reset_world():
