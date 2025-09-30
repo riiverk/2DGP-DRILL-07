@@ -16,7 +16,8 @@ def handle_events():
 
 
 class Grass:
-    pass
+    def __init__(self):
+        self.image = load_image('grass.png')
 
 
 def reset_world():
