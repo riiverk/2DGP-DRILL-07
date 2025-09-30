@@ -18,7 +18,8 @@ def handle_events():
 class Grass:
     def __init__(self):
         self.image = load_image('grass.png')
-
+    def draw(self):
+        pass
 
 def reset_world():
     global running
@@ -32,7 +33,10 @@ def update_world():
     pass
 
 def render_world():
-    pass
+    clear_canvas()
+    for game_object in world:
+        game_object.draw()
+    update_canvas()
 
 open_canvas()
 reset_world()
