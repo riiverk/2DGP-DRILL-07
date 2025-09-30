@@ -49,7 +49,8 @@ class Ball:
     def draw(self):
         self.image.draw(self.x, self.y)
     def update(self):
-        self.y -= self.speed
+        if self.y - self.speed > 60:
+            self.y -= self.speed
 
 
 def reset_world():
