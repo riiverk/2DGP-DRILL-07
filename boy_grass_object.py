@@ -47,7 +47,7 @@ class Ball:
         self.y = 599
         self.speed = random.randint(5, 15)
     def draw(self):
-        pass
+        self.image.draw(self.x, self.y)
     def update(self):
         pass
 
