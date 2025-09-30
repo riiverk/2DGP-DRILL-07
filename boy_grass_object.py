@@ -15,9 +15,17 @@ def handle_events():
             running = False
 
 
+class Grass:
+    pass
+
 
 def reset_world():
-    pass
+    global running
+    running = True
+    global world 
+    world = []
+    grass = Grass()
+    world.append(grass)
 
 def update_world():
     pass
