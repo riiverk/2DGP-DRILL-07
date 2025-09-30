@@ -37,7 +37,19 @@ class Boy:
 
 
 class Ball:
-    pass
+    def __init__(self):
+        self.size = random.randint(0, 1)
+        if self.size:
+            self.image = load_image('ball21x21.png')
+        else:
+            self.image = load_image('ball41x41.png')
+        self.x = random.randint(50, 750)
+        self.y = 599
+        self.speed = random.randint(5, 15)
+    def draw(self):
+        pass
+    def update(self):
+        pass
 
 
 def reset_world():
@@ -50,7 +62,7 @@ def reset_world():
     team = [Boy() for _ in range(11)]
     world += team
     balls = [Ball() for _ in range(20)]
-    world += 20
+    world += balls
 
 def update_world():
     for game_object in world:
