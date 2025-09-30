@@ -23,7 +23,12 @@ class Grass:
 
 
 class Boy:
-    pass
+    def __init__(self):
+        self.x = random.randint(100, 700)
+        self.image = load_image('run_animation.png')
+        self.frame = random.randint(0, 7)
+    def draw(self):
+        pass
 
 
 def reset_world():
