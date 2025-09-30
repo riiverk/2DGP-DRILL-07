@@ -29,6 +29,9 @@ class Boy:
         self.frame = random.randint(0, 7)
     def draw(self):
         self.image.clip_draw(self.frame * 100, 0, 100, 100, self.x, 90)
+    def update(self):
+        self.x += 5
+        self.frame = (self.frame + 1) % 8
 
 
 def reset_world():
@@ -42,7 +45,8 @@ def reset_world():
     world += team
 
 def update_world():
-    pass
+    for game_object in world:
+        game_object.update()
 
 def render_world():
     clear_canvas()
